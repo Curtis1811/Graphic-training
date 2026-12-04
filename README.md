@@ -53,7 +53,7 @@ npm run serve          # starts a tiny Node server (scripts/serve.mjs)
 ### Option A: install as a web app (easiest)
 
 1. Host the `web/` folder over HTTPS. The included GitHub Actions workflow
-   (`.github/workflows/pages.yml`) deploys it to GitHub Pages on every push to `main`. Turn it on
+   (`.github/workflows/pages.yml`) deploys it to GitHub Pages on every push to the default branch. Turn it on
    once under **Settings → Pages → Source: GitHub Actions**. The app will then be at
    `https://<user>.github.io/Graphic-training/`.
 2. Open that URL on your phone:
